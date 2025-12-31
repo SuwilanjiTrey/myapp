@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "71767110794",
+    "project_id": "travelapp-panashe",
+    "storage_bucket": "travelapp-panashe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:71767110794:android:bedb41925a52cffaa3e973",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXgBL2aG1iMqrOP4L9dzHZ342gBh7kt3Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
